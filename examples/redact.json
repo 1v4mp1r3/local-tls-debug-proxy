@@ -1,0 +1,26 @@
+{
+  "header_names": [
+    "authorization",
+    "cookie",
+    "set-cookie",
+    "proxy-authorization",
+    "x-api-key",
+    "x-auth-token"
+  ],
+  "body_keys": [
+    "password",
+    "passwd",
+    "token",
+    "access_token",
+    "refresh_token",
+    "secret",
+    "api_key",
+    "apikey"
+  ],
+  "patterns": [
+    "(?i)(bearer\\s+)[a-z0-9._\\-]+",
+    "(?i)(api[_-]?key[\"'\\s:=]+)[a-z0-9._\\-]+"
+  ],
+  "replacement": "[REDACTED]"
+}
+
